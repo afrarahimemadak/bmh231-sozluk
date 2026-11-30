@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
+    "hafta": 3,
+    "tanim": "URL, internette bir kaynağın adresini belirtir. Şema, alan adı, port, yol ve varsa sorgu bilgisi gibi bölümlerden oluşur.",
+    "ornek": "https://bozok.edu.tr/"
+  },
+  {
+    "id": 2,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "DNS, alan adlarını bilgisayarların iletişim kurarken kullandığı IP adreslerine çevirir. Böylece kullanıcıların sayısal IP adreslerini ezberlemesi gerekmez.",
+    "ornek": "bozok.edu.tr alan adının IP adresinin bulunması"
+  },
+  {
+    "id": 3,
+    "terim": "HTTP durum kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "HTTP durum kodu, sunucunun gelen isteğin sonucu hakkında istemciye verdiği sayısal bilgidir. 2xx başarıyı, 4xx istemci hatasını, 5xx sunucu hatasını belirtir.",
+    "ornek": "404 Not Found: istenen sayfanın bulunamaması"
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Git, dosyalarda yapılan değişiklikleri takip etmek ve projenin önceki sürümlerine dönebilmek için kullanılan dağıtık bir sürüm kontrol sistemidir.",
+    "ornek": "Bir web projesindeki kod değişikliklerinin geçmişini takip etmek"
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Commit, Git deposundaki seçilmiş değişikliklerin açıklama içeren bir kayıt olarak kaydedilmesidir. Her commit, projenin belirli bir andaki durumunu temsil eder.",
+    "ornek": "README dosyasındaki değişikliği 'README eklendi' mesajıyla kaydetmek"
+  },
+  {
+    "id": 6,
+    "terim": "npm",
+    "ingilizce": "Node Package Manager",
+    "hafta": 4,
+    "tanim": "npm, JavaScript projelerinde paketleri kurmak ve yönetmek için kullanılan paket yöneticisidir. Kurulan paketlerin bilgileri package.json ve package-lock.json dosyalarında tutulabilir.",
+    "ornek": "npm install dayjs komutuyla bir paketi projeye eklemek"
+  },
+  {
+    "id": 7,
+    "terim": "Semver",
+    "ingilizce": "Semantic Versioning",
+    "hafta": 4,
+    "tanim": "Semver, yazılım paketlerinin sürümlerini MAJOR.MINOR.PATCH biçiminde gösteren anlamsal sürümleme sistemidir. Bu sayede sürüm değişikliğinin kapsamı anlaşılır.",
+    "ornek": "3.2.1 sürümünde 3 ana, 2 küçük, 1 yama sürümünü belirtir"
+  },
+  {
+    "id": 8,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Semantik HTML, sayfadaki içeriğin anlamını ve görevini anlatan HTML etiketlerinin kullanılmasıdır. Bu etiketler sayfanın yapısını tarayıcıya ve yardımcı teknolojilere daha anlaşılır hâle getirir.",
+    "ornek": "Sayfa başlığı için header, gezinme alanı için nav kullanmak"
+  },
+  {
+    "id": 9,
+    "terim": "CSS kutu modeli",
+    "ingilizce": "CSS Box Model",
+    "hafta": 5,
+    "tanim": "CSS kutu modeli, HTML öğelerinin kapladığı alanı content, padding, border ve margin bölümleriyle açıklar. Bir öğenin toplam boyutu bu bölümlere göre belirlenir.",
+    "ornek": "Bir kartın iç boşluğunu padding, dış boşluğunu margin ile ayarlamak"
+  },
+  {
+    "id": 10,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Flexbox, öğeleri bir satır veya sütun boyunca düzenlemek ve aralarındaki boşlukları hizalamak için kullanılan CSS yerleşim yöntemidir. Özellikle tek boyutlu yerleşimlerde kullanılır.",
+    "ornek": "Bir menüdeki bağlantıları yatayda hizalamak"
+  },
+  {
+    "id": 11,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "DOM, HTML belgesinin tarayıcı tarafından nesnelerden oluşan bir ağaç yapısına dönüştürülmüş hâlidir. JavaScript ile bu yapıdaki öğeler seçilebilir ve değiştirilebilir.",
+    "ornek": "Bir düğmeye basıldığında sayfadaki başlık metnini değiştirmek"
+  },
+  {
+    "id": 12,
+    "terim": "Olay yönetimi",
+    "ingilizce": "Event Handling",
+    "hafta": 6,
+    "tanim": "Olay yönetimi, kullanıcının tıklama veya klavyeden tuşa basma gibi etkileşimlerine karşılık çalışacak kodun belirlenmesidir. JavaScript'te olay dinleyicileriyle gerçekleştirilir.",
+    "ornek": "Bir butona click olayı dinleyicisi eklemek"
+  },
+  {
+    "id": 13,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Promise, JavaScript'te daha sonra tamamlanacak bir işlemin sonucunu temsil eder. İşlem beklemede, başarılı veya başarısız durumda olabilir.",
+    "ornek": "Sunucudan veri alma işleminin sonucunu then ve catch ile ele almak"
+  },
+  {
+    "id": 14,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Fetch API, JavaScript üzerinden sunucuya HTTP isteği göndermek ve gelen yanıtı işlemek için kullanılır. Genellikle Promise ile birlikte çalışır.",
+    "ornek": "fetch('/api/urunler') ile sunucudan ürün listesini istemek"
+  },
+  {
+    "id": 15,
+    "terim": "Component",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Component, kendi görünümü ve davranışı olan, arayüzde tekrar kullanılabilen parçadır. Birden fazla bileşen bir araya gelerek sayfanın yapısını oluşturabilir.",
+    "ornek": "Bir proje panosunda aynı tasarıma sahip ProjeKarti bileşenini tekrar kullanmak"
+  },
+  {
+    "id": 16,
+    "terim": "Props",
+    "ingilizce": "Properties",
+    "hafta": 9,
+    "tanim": "Props, üst bileşenden alt bileşene aktarılan özellik ve verilerdir. Alt bileşen bu değerleri kullanır ancak kendisine verilen props değerlerini doğrudan değiştirmez.",
+    "ornek": "ProjeKarti bileşenine proje adı ve beğeni sayısı göndermek"
+  },
+  {
+    "id": 17,
+    "terim": "State",
+    "ingilizce": "State",
+    "hafta": 9,
+    "tanim": "State, bir bileşenin kendi içinde tuttuğu ve zamanla değişebilen veridir. State değiştiğinde ilgili bileşen ekranda yeniden güncellenir.",
+    "ornek": "Bir beğeni düğmesine basıldığında beğeni sayısının artması"
+  }
+]
