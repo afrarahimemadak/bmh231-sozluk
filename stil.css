@@ -1,0 +1,114 @@
+/* Genel sayfa görünümü */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #EAF7EC;
+    color: #39313B;
+    line-height: 1.5;
+}
+
+/* Ana başlıklar */
+h1, h2 {
+    color: #684477;
+}
+
+/* Araç çubuğu */
+.arac-cubugu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    padding: 16px;
+}
+
+/* Arama kutusu */
+input[type="search"] {
+    padding: 10px;
+    border: 1px solid #A875CB;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+}
+
+/* Hafta düğmeleri */
+.hafta-dugmeleri {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Düğmeler */
+button {
+    background-color: #A875CB;
+    color: #FFFFFF;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Kart listesi */
+main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+    padding: 16px;
+}
+
+/* Kartların görünümü */
+.kart {
+    background-color: #E2D9DA;
+    padding: 20px;
+    border: 2px solid #A875CB;
+    border-radius: 14px;
+    box-shadow: 0 3px 8px rgba(168, 117, 203, 0.18);
+}
+
+/* Kart başlığı */
+.kart h2 {
+    color: #56365F;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+/* İngilizce kavram adı */
+.ingilizce {
+    font-size: 13px;
+    color: #684477;
+    font-weight: normal;
+}
+
+/* Hafta etiketi */
+.etiket {
+    display: inline-block;
+    background-color: #D47FBC;
+    color: #392238;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 5px 0 12px 0;
+}
+
+/* Kavram tanımı */
+.tanim {
+    color: #39313B;
+    font-size: 15px;
+}
+
+/* Örnek bölümü */
+.ornek {
+    color: #493342;
+    font-style: italic;
+    background-color: #DDAFC3;
+    padding: 10px;
+    border-left: 3px solid #A875CB;
+    border-radius: 6px;
+}
+
+/* Alt bilgi */
+footer {
+    background-color: #DDAFC3;
+    color: #39313B;
+    padding: 20px;
+    text-align: center;
+}
