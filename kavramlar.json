@@ -134,5 +134,69 @@
     "hafta": 9,
     "tanim": "State, bir bileşenin kendi içinde tuttuğu ve zamanla değişebilen veridir. State değiştiğinde ilgili bileşen ekranda yeniden güncellenir.",
     "ornek": "Bir beğeni düğmesine basıldığında beğeni sayısının artması"
+  },
+  {
+    "id": 18,
+    "terim": "Hydration",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "SSR veya SSG ile gelen HTML'in JavaScript sayesinde etkileşimli hâle getirilmesidir.",
+    "ornek": "Sayfadaki butonların JavaScript yüklendikten sonra çalışmaya başlaması."
+  },
+  {
+    "id": 19,
+    "terim": "ISR",
+    "ingilizce": "Incremental Static Regeneration",
+    "hafta": 10,
+    "tanim": "Statik olarak oluşturulan sayfaların belirli aralıklarla yeniden oluşturulmasıdır.",
+    "ornek": "Bir haber sitesinin ana sayfasının 5 dakikada bir yenilenmesi."
+  },
+  {
+    "id": 20,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "React, Vue veya Svelte gibi arayüz framework'lerinin üzerine kurulan ve web uygulaması geliştirmek için ek özellikler sağlayan yapıdır.",
+    "ornek": "Next.js ve Nuxt."
+  },
+  {
+    "id": 21,
+    "terim": "API Rotası",
+    "ingilizce": "API Route",
+    "hafta": 10,
+    "tanim": "Bir web projesinde sunucu tarafında çalışan ve istekleri karşılayan adreslerdir.",
+    "ornek": "fetch('/api/etkinlikler') ile etkinlik listesinin istenmesi."
+  },
+  {
+    "id": 22,
+    "terim": "Middleware",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Gelen isteklerde asıl işlem yapılmadan önce çalışan ara katmandır.",
+    "ornek": "Oturum kontrolü, kayıt tutma ve sıkıştırma işlemleri."
+  },
+  {
+    "id": 23,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanındaki tabloları programlama dilindeki nesneler gibi kullanmamızı sağlar.",
+    "ornek": "Kavram.tumu() komutuyla veritabanındaki kavram kayıtlarının getirilmesi."
+  },
+  {
+    "id": 24,
+    "terim": "MVC",
+    "ingilizce": "Model-View-Controller",
+    "hafta": 11,
+    "tanim": "Uygulamadaki kodları Model, View ve Controller olmak üzere üç bölüme ayıran yapıdır.",
+    "ornek": "Etkinlik panosunda Model etkinlik verilerini tutar, View etkinlikleri gösterir, Controller ise verileri yönetir."
+  },
+  {
+    "id": 25,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "İstemci ve sunucu arasında HTTP istekleri aracılığıyla veri alışverişi yapılmasını sağlayan API yaklaşımıdır.",
+    "ornek": "GET /api/kavramlar isteğiyle kavram listesinin JSON olarak alınması."
   }
 ]
