@@ -12,6 +12,12 @@ h1, h2 {
     color: #684477;
 }
 
+/* Üst bölüm */
+header {
+    padding: 16px;
+    background-color: #DDAFC3;
+}
+
 /* Araç çubuğu */
 .arac-cubugu {
     display: flex;
