@@ -30,7 +30,7 @@ header {
 /* Arama kutusu */
 input[type="search"] {
     padding: 10px;
-    border: 1px solid #A875CB;
+    border: 1px solid #8A55AD;
     border-radius: 8px;
     background-color: #FFFFFF;
 }
@@ -44,7 +44,7 @@ input[type="search"] {
 
 /* Düğmeler */
 button {
-    background-color: #A875CB;
+    background-color: #8A55AD;
     color: #FFFFFF;
     border: none;
     padding: 9px 15px;
