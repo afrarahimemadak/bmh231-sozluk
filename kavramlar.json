@@ -198,5 +198,61 @@
     "hafta": 11,
     "tanim": "İstemci ve sunucu arasında HTTP istekleri aracılığıyla veri alışverişi yapılmasını sağlayan API yaklaşımıdır.",
     "ornek": "GET /api/kavramlar isteğiyle kavram listesinin JSON olarak alınması."
+  },
+  {
+    "id": 26,
+    "terim": "Olay Dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının yaptığı tıklama gibi olayları dinler ve olay gerçekleştiğinde belirlenen işlemi çalıştırır.",
+    "ornek": "Bir butona tıklandığında ekrana mesaj yazdırmak."
+  },
+  {
+    "id": 27,
+    "terim": "HTML Öğesi Oluşturma",
+    "ingilizce": "createElement",
+    "hafta": 6,
+    "tanim": "JavaScript ile yeni bir HTML öğesi oluşturur. Ancak oluşturulan öğenin sayfada görünmesi için ayrıca sayfaya eklenmesi gerekir.",
+    "ornek": "document.createElement(\"div\") ile bir div oluşturup appendChild() ile sayfaya eklemek."
+  },
+  {
+    "id": 28,
+    "terim": "Asenkron Bekleme",
+    "ingilizce": "Async/Await",
+    "hafta": 7,
+    "tanim": "Uzun süren işlemlerin programı tamamen durdurmadan yapılmasını sağlar. Await ile işlemin tamamlanması beklenir.",
+    "ornek": "await fetch('kavramlar.json') ile verinin gelmesini beklemek."
+  },
+  {
+    "id": 29,
+    "terim": "JSON Veri Formatı",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verilerin anahtar ve değer şeklinde tutulmasını ve sunucu ile istemci arasında gönderilmesini sağlar.",
+    "ornek": "{\"ad\": \"Afra\", \"bolum\": \"Bilgisayar\"}"
+  },
+  {
+    "id": 30,
+    "terim": "Hata Yakalama",
+    "ingilizce": "try/catch",
+    "hafta": 7,
+    "tanim": "Kod çalışırken oluşabilecek hataları yakalamak ve programın hata nedeniyle durmasını önlemek için kullanılır.",
+    "ornek": "Fetch işlemi sırasında oluşabilecek hatayı catch ile yakalamak."
+  },
+  {
+    "id": 31,
+    "terim": "Birincil Anahtar",
+    "ingilizce": "Primary Key",
+    "hafta": 12,
+    "tanim": "Veritabanında her kaydı birbirinden ayırmak için kullanılan, aynı değere sahip olmayan alandır.",
+    "ornek": "Öğrenci numarası her öğrenciye özel olduğu için birincil anahtar olabilir."
+  },
+  {
+    "id": 32,
+    "terim": "Yabancı Anahtar",
+    "ingilizce": "Foreign Key",
+    "hafta": 12,
+    "tanim": "Bir tablodaki kaydı başka bir tablonun birincil anahtarına bağlamak için kullanılan alandır.",
+    "ornek": "Öğrenci tablosundaki ders numarasının dersler tablosundaki ders numarasına bağlanması."
   }
 ]
