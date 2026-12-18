@@ -1,5 +1,6 @@
 const durumYazisi = document.querySelector("#durum");
 const kartAlani = document.querySelector("#kartlar");
+const aramaKutusu = document.querySelector("#arama");
 
 let kavramlar = [];
 
@@ -41,6 +42,24 @@ function kartlariCiz(liste) {
     }
 }
 
+// Arama fonksiyonu
+function listeyiGuncelle() {
+    const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
+
+    const sonuc = kavramlar.filter(function (kavram) {
+        return kavram.terim.toLocaleLowerCase("tr").includes(aranan)
+            || kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
+    });
+
+    kartlariCiz(sonuc);
+
+    if (sonuc.length === 0) {
+        durumYazisi.textContent = "Aramanıza uygun kavram yok.";
+    } else {
+        durumYazisi.textContent = sonuc.length + " kavram gösteriliyor.";
+    }
+}
+
 async function kavramlariYukle() {
     durumYazisi.textContent = "Kavramlar yükleniyor...";
 
@@ -62,5 +81,8 @@ async function kavramlariYukle() {
         console.log(hata.message);
     }
 }
+
+// Arama kutusunu dinle
+aramaKutusu.addEventListener("input", listeyiGuncelle);
 
 kavramlariYukle();
