@@ -52,6 +52,12 @@ button {
     cursor: pointer;
 }
 
+/* Seçili hafta düğmesi */
+button.aktif {
+    background-color: #56365F;
+    font-weight: bold;
+}
+
 /* Kart listesi */
 main {
     display: grid;
@@ -109,6 +115,12 @@ main {
     padding: 10px;
     border-left: 3px solid #A875CB;
     border-radius: 6px;
+}
+
+/* Durum yazısı */
+#durum {
+    padding: 8px 16px;
+    font-weight: bold;
 }
 
 /* Alt bilgi */

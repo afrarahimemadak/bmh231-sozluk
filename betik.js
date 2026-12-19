@@ -3,6 +3,7 @@ const kartAlani = document.querySelector("#kartlar");
 const aramaKutusu = document.querySelector("#arama");
 
 let kavramlar = [];
+let seciliHafta = "hepsi";
 
 function kartlariCiz(liste) {
     kartAlani.textContent = "";
@@ -42,24 +43,6 @@ function kartlariCiz(liste) {
     }
 }
 
-// Arama fonksiyonu
-function listeyiGuncelle() {
-    const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
-
-    const sonuc = kavramlar.filter(function (kavram) {
-        return kavram.terim.toLocaleLowerCase("tr").includes(aranan)
-            || kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
-    });
-
-    kartlariCiz(sonuc);
-
-    if (sonuc.length === 0) {
-        durumYazisi.textContent = "Aramanıza uygun kavram yok.";
-    } else {
-        durumYazisi.textContent = sonuc.length + " kavram gösteriliyor.";
-    }
-}
-
 async function kavramlariYukle() {
     durumYazisi.textContent = "Kavramlar yükleniyor...";
 
@@ -72,9 +55,7 @@ async function kavramlariYukle() {
 
         kavramlar = await yanit.json();
 
-        kartlariCiz(kavramlar);
-
-        durumYazisi.textContent = kavramlar.length + " kavram yüklendi.";
+        listeyiGuncelle();
 
     } catch (hata) {
         durumYazisi.textContent = "Kavramlar yüklenemedi. Lütfen sayfayı yenileyin.";
@@ -82,7 +63,50 @@ async function kavramlariYukle() {
     }
 }
 
-// Arama kutusunu dinle
+function listeyiGuncelle() {
+    const aranan = aramaKutusu.value.toLocaleLowerCase("tr");
+
+    const sonuc = kavramlar.filter(function (kavram) {
+        const metinUyar = kavram.terim.toLocaleLowerCase("tr").includes(aranan)
+            || kavram.tanim.toLocaleLowerCase("tr").includes(aranan);
+
+        const haftaUyar = (seciliHafta === "hepsi")
+            || (String(kavram.hafta) === seciliHafta);
+
+        return metinUyar && haftaUyar;
+    });
+
+    kartlariCiz(sonuc);
+
+    if (sonuc.length === 0) {
+        durumYazisi.textContent = "Aramanıza uygun kavram yok.";
+    } else {
+        durumYazisi.textContent = sonuc.length + " kavram gösteriliyor.";
+    }
+}
+
 aramaKutusu.addEventListener("input", listeyiGuncelle);
+
+const haftaDugmeleri = document.querySelectorAll(".hafta-dugmeleri button");
+
+for (const dugme of haftaDugmeleri) {
+    dugme.addEventListener("click", function () {
+        const metin = dugme.textContent;
+
+        if (metin === "Tümü") {
+            seciliHafta = "hepsi";
+        } else {
+            seciliHafta = metin.replace("Hafta ", "");
+        }
+
+        for (const d of haftaDugmeleri) {
+            d.classList.remove("aktif");
+        }
+
+        dugme.classList.add("aktif");
+
+        listeyiGuncelle();
+    });
+}
 
 kavramlariYukle();
