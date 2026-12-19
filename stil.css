@@ -117,6 +117,18 @@ main {
     border-radius: 6px;
 }
 
+/* Örnek göster/gizle düğmesi */
+.ornek-dugme {
+    font-size: 13px;
+    padding: 6px 12px;
+    margin-bottom: 8px;
+}
+
+/* Gizli öğe */
+.gizli {
+    display: none;
+}
+
 /* Durum yazısı */
 #durum {
     padding: 8px 16px;

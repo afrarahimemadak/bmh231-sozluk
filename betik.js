@@ -38,7 +38,25 @@ function kartlariCiz(liste) {
 
         ornek.append(kalin, kavram.ornek);
 
-        kart.append(etiket, tanim, ornek);
+        // Örneği göster/gizle düğmesi
+        const ornekDugme = document.createElement("button");
+        ornekDugme.type = "button";
+        ornekDugme.className = "ornek-dugme";
+        ornekDugme.textContent = "Örneği göster";
+
+        ornek.classList.add("gizli");
+
+        ornekDugme.addEventListener("click", function () {
+            ornek.classList.toggle("gizli");
+
+            if (ornek.classList.contains("gizli")) {
+                ornekDugme.textContent = "Örneği göster";
+            } else {
+                ornekDugme.textContent = "Örneği gizle";
+            }
+        });
+
+        kart.append(etiket, tanim, ornekDugme, ornek);
         kartAlani.append(kart);
     }
 }
@@ -87,6 +105,7 @@ function listeyiGuncelle() {
 
 aramaKutusu.addEventListener("input", listeyiGuncelle);
 
+// Hafta düğmeleri
 const haftaDugmeleri = document.querySelectorAll(".hafta-dugmeleri button");
 
 for (const dugme of haftaDugmeleri) {
